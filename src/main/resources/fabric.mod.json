@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "sandboxxr",
+	"version": "${version}",
+	"name": "sandboxxr",
+	"description": "Go from a server to a creative test world instantly",
+	"authors": [
+		"zog"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/sandboxxr/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"zog.sandboxxr.Sandboxxr"
+		],
+		"client": [
+			"zog.sandboxxr.SandboxxrClient"
+		]
+	},
+	"mixins": [
+		"sandboxxr.mixins.json",
+		{
+			"config": "sandboxxr.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
